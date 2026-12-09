@@ -2,11 +2,12 @@
 
 Aplikasi web PHP (bukan HTML statis) dengan login dan 3 role:
 
-| Role | Username | Password | Halaman |
-|------|----------|----------|---------|
-| Admin | admin | admin123 | dashboard_admin.php |
-| Guru Piket | piket | piket123 | dashboard_piket.php |
-| Guru BK | bk | bk123 | dashboard_bk.php |
+| Role | Halaman |
+|------|---------|
+| Admin | dashboard_admin.php |
+| Guru Piket | dashboard_piket.php |
+| Guru BK | dashboard_bk.php |
+
 
 ## Cara menjalankan
 1. Install XAMPP, nyalakan Apache dan MySQL.
